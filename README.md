@@ -47,8 +47,13 @@ scripts/
 
 Ajouter une cabine pour tout le monde = l'ajouter dans `data/curated.json` puis `npm run data`.
 
-## Hébergement (Netlify, gratuit)
-```bash
-npm run build && netlify deploy --prod --dir=dist
-```
+## Hébergement (GitHub Pages, gratuit)
+App : **https://misteryeti.github.io/PhotoSpot/**
+
+`.github/workflows/deploy.yml` déploie à chaque push sur `main`, et chaque lundi rafraîchit les données OSM
+avant de redéployer (déclenchable à la main : onglet Actions → Run workflow).
+
 Sur iPhone : ouvrir l'URL dans **Safari** → Partager → **Sur l'écran d'accueil**.
+Une nouvelle version s'installe automatiquement au lancement suivant de l'app.
+
+(Alternative : `netlify.toml` est prêt, `BASE_PATH` par défaut = `/`.)
