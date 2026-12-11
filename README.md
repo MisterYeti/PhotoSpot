@@ -48,7 +48,7 @@ scripts/
 Ajouter une cabine pour tout le monde = l'ajouter dans `data/curated.json` puis `npm run data`.
 
 ## Hébergement (GitHub Pages, gratuit)
-App : **https://misteryeti.github.io/PhotoSpot/**
+App : **https://misteryeti.github.io/photospot/**
 
 `.github/workflows/deploy.yml` déploie à chaque push sur `main`, et chaque lundi rafraîchit les données OSM
 avant de redéployer (déclenchable à la main : onglet Actions → Run workflow).
